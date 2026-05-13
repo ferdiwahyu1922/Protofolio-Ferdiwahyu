@@ -47,10 +47,10 @@ export default function Home() {
               Halo, saya Ferdi Wahyu. Seorang <i>Fullstack Web Developer</i> yang fokus membangun aplikasi web modern yang cepat, rapi, dan scalable.
             </p>
             <div className="hero-actions animate-fade-in delay-3">
-              <Link href="#projects" className="btn btn-primary">
+              <Link href="/CV Ferdi Wahyu Prasetiyo.pdf" className="btn btn-primary">
                 Lihat Portofolio
               </Link>
-              <a href="#" className="btn btn-secondary">
+              <a href="/CV Ferdi Wahyu Prasetiyo.pdf" className="btn btn-secondary">
                 Download CV
               </a>
             </div>
